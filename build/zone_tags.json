@@ -1,0 +1,58 @@
+[
+{
+"key": "old",
+"name_th": "เมืองเก่า",
+"name_en": "Old Town",
+"tag_th": "ทุ่งศรีเมือง ริมมูล วัดเก่า",
+"tag_en": "Thung Si Mueang, riverside, old temples",
+"url": "https://www.youtube.com/watch?v=ga5lAHsb_pU"
+},
+{
+"key": "chaeng",
+"name_th": "แจ้งสนิท–ทัพไทย",
+"name_en": "Chaeng Sanit",
+"tag_th": "ราชภัฏ หอพัก ชุมชนใหม่",
+"tag_en": "Rajabhat, dorms, new suburbs",
+"url": "https://pantip.com/topic/35026989"
+},
+{
+"key": "chayangkun",
+"name_th": "ชยางกูร–วงแหวน",
+"name_en": "Chayangkun",
+"tag_th": "ถ.ชยางกูร บขส. ขามใหญ่",
+"tag_en": "Chayangkun Rd, bus terminal, Kham Yai",
+"url": "https://pantip.com/topic/35026989"
+},
+{
+"key": "airport",
+"name_th": "สนามบิน–ห้วยวังนอง",
+"name_en": "Airport",
+"tag_th": "สนามบิน กองบิน 21",
+"tag_en": "Airport & Wing 21",
+"url": "https://en.wikipedia.org/wiki/Ubon_Ratchathani_Airport"
+},
+{
+"key": "warin",
+"name_th": "ในเมืองวารินฯ",
+"name_en": "Warin",
+"tag_th": "สถานีรถไฟ ตลาดเจริญศรี",
+"tag_en": "Train station & market",
+"url": "https://pantip.com/topic/35026989"
+},
+{
+"key": "ubu",
+"name_th": "ม.อุบลฯ",
+"name_en": "UBU",
+"tag_th": "ถ.สถลมาร์ค หอพักนักศึกษา",
+"tag_en": "Sathon Mark Rd, student dorms",
+"url": "https://en.wikipedia.org/wiki/Ubon_Ratchathani_University"
+},
+{
+"key": "outskirts",
+"name_th": "ชานเมือง",
+"name_en": "Outskirts",
+"tag_th": "ทุ่งนา หมู่บ้าน",
+"tag_en": "Fields & villages",
+"url": ""
+}
+]
