@@ -440,6 +440,7 @@ const pop = $('pop'), v3 = new THREE.Vector3();
 const showPop = c => {
   $('pname').textContent = c.n; $('parea').textContent = c.area;
   const dname = c.n.split(' · ')[0].trim();
+  $('pdir').target = mobile() ? '_self' : '_blank';
   $('pdir').href = 'https://www.google.com/maps/dir/?api=1&destination=' + (c.ch ? c.ll[0] + ',' + c.ll[1] : encodeURIComponent(dname + ' อุบลราชธานี'));
   $('parea').textContent = c.area;
   $('pfav').setAttribute('aria-pressed', favs.has(c.n));
