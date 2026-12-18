@@ -49,7 +49,8 @@
   "notes": "No dated 2025-26 evidence found this round; Wongnai listing has no reviews.",
   "recheck": "PASS",
   "recheck_notes": "OSM pin 6 m from Overture meta record 'Lava Java Coffee Roaster' 122 Phichitrangsan Rd.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/6905750221 record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (7 m from pin)."
  },
  {
   "name": "Anna Coffee Roasters",
@@ -92,7 +93,8 @@
   "notes": "Not re-checked online this round (budget); Wanderlog list Oct 2026 shows it without closure label (undated).",
   "recheck": "PASS",
   "recheck_notes": "OSM pin 11 m from Overture f5232c7d 'Anna Coffee Roasters PhichitRangsan' 85/7. Anna has other branches (e.g. Huaruea); this pin is the Phichit Rangsan one.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/6912061099 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (7 m from pin)."
  },
  {
   "name": "BARN Sakpha (ซักผ้า)",
@@ -138,7 +140,8 @@
   "notes": "NOT MAINLY A CAFE: Wongnai reviews call BARN Sakpha a secret bar. Suggest removing from the café map. | restored 2026-12-18 at the maintainer's request",
   "category": "nightlife",
   "category_label": "Coffee & Cocktail Bar",
-  "address_conflict": "OSM node 6914317572 and Overture 9c9562e6 (38/2 ถนน เทพโยธี) agree within 3 m; pin 17 m from Thep Yothi Rd."
+  "address_conflict": "OSM node 6914317572 and Overture 9c9562e6 (38/2 ถนน เทพโยธี) agree within 3 m; pin 17 m from Thep Yothi Rd.",
+  "directions_check": "PASS. Pin = OpenStreetMap node/6914317572 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (6 m from pin)."
  },
  {
   "name": "NAP's Coffee & Roasters",
@@ -178,7 +181,8 @@
   ],
   "prev_list": "mapped",
   "notes": "",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/11647723471 record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (12 m from pin)."
  },
  {
   "name": "Let Me Drink Café",
@@ -225,7 +229,8 @@
   "notes": "Not re-checked online this round.",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "OSM pin 6 m from Overture meta record with same name/address. Wanderlog description also mentions '202/3 Suriyat Rd' (possible older/other address, not checked). Nothing found dated 2025-26.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/11651894472 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (3 m from pin)."
  },
  {
   "name": "115 Bakehouse Old Town",
@@ -264,7 +269,8 @@
   ],
   "prev_list": "mapped",
   "notes": "",
-  "category": "bakery"
+  "category": "bakery",
+  "directions_check": "PASS. Pin = OpenStreetMap node/12322566101 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (19 m from pin)."
  },
  {
   "name": "ROOF coffee",
@@ -311,7 +317,8 @@
   "notes": "",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "OSM pin 5 m from Overture 92f67d0c 'ROOF coffee' 136 Ratchabut. A Lemon8 hit was 'RED ROOF coffee & eatery' in Soi Sukha-Uppatham, a different shop. No 2025-26 evidence.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/12767896101 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (6 m from pin)."
  },
  {
   "name": "KOLé Bakery Bar",
@@ -353,7 +360,8 @@
   "notes": "Not re-checked online this round; mentioned in an undated Lemon8 2025 round-up.",
   "recheck": "PASS",
   "recheck_notes": "OSM pin 9 m from Overture 88bdc89f 'KOLé Bakery Bar' 246 Phrommarat. Listed as bakery/dessert shop rather than coffee shop; a bakery café, kept as PASS.",
-  "category": "bakery"
+  "category": "bakery",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13739115201 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (9 m from pin)."
  },
  {
   "name": "Blendstorm Coffee Roasters",
@@ -395,7 +403,8 @@
   "notes": "Not re-checked online this round; Lemon8 posts (undated).",
   "recheck": "PASS",
   "recheck_notes": "OSM pin 2 m from Overture 25be4d32 same name/address.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13979329602 record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (3 m from pin)."
  },
  {
   "name": "Tweez Roasters (Old Town)",
@@ -435,7 +444,8 @@
   ],
   "prev_list": "mapped",
   "notes": "",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13987309801 record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (29 m from pin)."
  },
  {
   "name": "Drink Coffee & Roaster (Secondary)",
@@ -482,7 +492,8 @@
   "notes": "Newest dated evidence 2022.",
   "recheck": "PASS",
   "recheck_notes": "OSM pin 2 m from Overture ec93dfa2 'Drink Coffee & Roaster' 124 Ratchabut.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13987370301 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (7 m from pin)."
  },
  {
   "name": "Sarin Coffee & Bakery (สริน)",
@@ -523,7 +534,8 @@
   "notes": "Not re-checked. NOTE: Overture \"Sarin Coffee and Cake\" (341 Sappasit, 1 km away) and \"Sarin Coffee\" (Phalochai) are other Sarin branches, not this pin.",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Sarin is a local multi-branch brand (Overture also has Sappasit 341, Phalochai, Rajabhat, Warin branches). This OSM pin (tagged shop=bakery, hours 07-17) is 23 m from the old-town meta record 'สรินคาเฟ่', so identity/location OK. The Wanderlog 'Sarin Coffee & Cake' with Google reviews is the Sappasi",
-  "category": "bakery"
+  "category": "bakery",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13318558401 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (name search opened another place 1005 m away)."
  },
  {
   "name": "Café Amazon (ทุ่งศรีเมือง)",
@@ -559,7 +571,8 @@
   "notes": "Chain branch at Thung Si Mueang (158/1 Ratchabut Rd). Not in the AllThePlaces Café Amazon store-locator scrape in this pack; Meta page only.",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "OSM pin 9 m from meta record Café Amazon 158/1 ถ.ราชบุตร (conf 0.997). Not in the AllThePlaces official store list (2026-12-02): the nearest AllThePlaces Amazon is 62 ถ.ราชบุตร, 327 m south (29c75989). Absence is not proof of closure, but it means no current official listing for this branch; check w",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/5516362604 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "46's BREW specialty coffee",
@@ -611,7 +624,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture 7307bcc8 '46's Brew' is 14 m away. A separate meta record 'KORI KORI' (e4df8b6e) shares the same 425 address 3 m from the pin; no sign 46's Brew was replaced, possibly a shop sharing the building.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13996783401 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (14 m from pin)."
  },
  {
   "name": "เสรีสุข · Saeree Sook",
@@ -653,7 +667,8 @@
   "notes": "Not re-checked online. Second Overture \"Saereesook\" a6282fa1 (76 Chayangkun, 1.4 km) may be another branch.",
   "recheck": "PASS",
   "recheck_notes": "OSM pin 7 m from Foursquare record 'Saereesook' (updated 2026-11). Street address not confirmed beyond that.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/14354008101 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (15 m from pin)."
  },
  {
   "name": "สตาร์บัคส์ · Starbucks (Chayangkun)",
@@ -697,7 +712,8 @@
   "notes": "Chain branch; not checked against the Starbucks TH locator this round. | Same as mapped DB record index 40 \"สตาร์บัคส์ · Starbucks (Chayangkun)\" (OSM node/6337898591, Chayangkun Rd 24 m).",
   "recheck": "PASS",
   "recheck_notes": "OSM pin 2 m from Overture meta 9fd21927 'Starbucks, Chayangkul Rd'.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/6337898591 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (141 Chayangkun Rd)",
@@ -737,7 +753,8 @@
   ],
   "prev_list": "mapped",
   "notes": "Overture ATP point 44 m from OSM; kept OSM.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/7792518550 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (187/1 Uppalisan Rd)",
@@ -777,7 +794,8 @@
   ],
   "prev_list": "mapped",
   "notes": "",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/4405149090 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (584/1 Chayangkun Rd)",
@@ -817,7 +835,8 @@
   ],
   "prev_list": "mapped",
   "notes": "",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13390707974 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "Yuu cafe",
@@ -858,7 +877,8 @@
   ],
   "prev_list": "mapped",
   "notes": "OSM node is the hotel (Yuu Hotel); café is inside.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/7792446616 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (9 m from pin)."
  },
  {
   "name": "a-ga-ve café & restaurant (อากาเว่)",
@@ -900,7 +920,8 @@
   ],
   "prev_list": "mapped",
   "notes": "Mainly a Vietnamese restaurant with café; keep only if restaurants-with-café are wanted.",
-  "category": "restaurant"
+  "category": "restaurant",
+  "directions_check": "Pin = OpenStreetMap node/5838574787 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (name search opened another place 1060 m away). MANUAL CHECK: Overture has this café at our pin (149/4 Phalorangrit Rd, confidence 0.99) and also an \"Agave Vietnamese Cuisine and Cafe\" record about 1.06 km east (confidence 0.94); it may have moved or have two sites. Popup shows \"location still being verified\"."
  },
  {
   "name": "Peppers Restaurant & Bakery (เปปเปอร์ส)",
@@ -1019,7 +1040,8 @@
   ],
   "prev_list": "mapped",
   "notes": "",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/6346525273 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "Arabus Experience Cafe",
@@ -1061,7 +1083,8 @@
   "notes": "Overture \"Arabus Experience Cafe สาขากลางเมือง\" 308 Khuanthani Rd (conf 0.74), 277 m from the old approximate pin. Wongnai Arabus listing found is the Warin/university branch, not this one.",
   "recheck": "PASS",
   "recheck_notes": "Overture ad5f85a5 name 'Arabus Experience Cafe สาขากลางเมือง' matches the Wongnai branch name; house number 308 vs 312 is a few doors, fine.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "SANGOB (สงบ)",
@@ -1108,7 +1131,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture 3c4810b4 same name/address/website.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "SongSarn (ส่งสาร) Coffee & Home Roaster",
@@ -1160,7 +1184,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture 6a6a54b8 same name/address. SongSarn also has a separate Warin railway-station branch; this pin is the old-town one.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (5 m from pin)."
  },
  {
   "name": "Normal UBON",
@@ -1207,7 +1232,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture a76eb09d same name/address.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (8 m from pin)."
  },
  {
   "name": "Abe Specialty Coffee",
@@ -1254,7 +1280,8 @@
   "notes": "Near Yuu hotel, Upparat Rd.",
   "recheck": "PASS",
   "recheck_notes": "Overture 48431b9a same name; Yuu Hotel record is 45 m away, matching 'across from YUU hotel'.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (0 m from pin)."
  },
  {
   "name": "CafeInn Ubon (คาเฟ่อินน์)",
@@ -1301,7 +1328,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture f1fce8a9 same name/address. Also serves Thai food, but listed as coffee shop.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "Tree Cafe Rim Moon",
@@ -1348,7 +1376,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture 40f9dc06 same name/house number. Open late (to midnight); listed as café.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (5 m from pin)."
  },
  {
   "name": "Amarna Coffee Roastery",
@@ -1395,7 +1424,8 @@
   "notes": "Older listing \"Amarna Homebrewing\" (Overture a627225c, Phrommarat Rd) is likely the former site.",
   "recheck": "PASS",
   "recheck_notes": "Pin is 14 m from Overture 'Agave Vietnam Cuisine & Cafe' (149/4 Phalorangrit), consistent with the move to the old Agave spot. Older posts show an old-town address, so this is the current location.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (2 m from pin)."
  },
  {
   "name": "11.11 Gallery and Coffee",
@@ -1442,7 +1472,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture 33d0a332 same name/address.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (5 m from pin)."
  },
  {
   "name": "Snack Sho Coffee",
@@ -1489,7 +1520,8 @@
   "notes": "",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Overture 0a8ab1fa same name, website and house number. Mixed café / evening restaurant-bar; coffee is the daytime core, so not failed as not-café, but borderline. No 2025-26 evidence found.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "Rogue in Town (โรก อิน ทาวน์)",
@@ -1541,7 +1573,8 @@
   "notes": "Overture name \"Rogue Roasters\", 15-17 Ratchabut Rd, 1 m from old pin.",
   "recheck": "PASS",
   "recheck_notes": "Overture e7ed6977 is named 'Rogue Roasters' (15-17 Ratchabut, Facebook). Same brand: Rogue Roasters moved from Warin (old Foursquare record 7ce21d33 on Sathonlamak Rd) to the old town as Rogue in Town, so identity OK.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "ZEN Old Town",
@@ -1595,7 +1628,8 @@
   "recheck_notes": "Identity and location OK (Overture 97c8d878 'ZEN Old Town - Modern Tea & Everyday Coffee'), but Wongnai files it as a bubble tea shop and the Zen brand is a bubble-tea chain (another Overture record: 'Zen ชานมไข่มุก ปตท.เมืองทอง'). Mainly bubble tea.",
   "category": "cafe",
   "category_label": "Tea, Matcha & Coffee Café",
-  "address_conflict": "Wongnai gives 185 Phrommathep, Overture 156 Phrommathep (same road); pin 19 m from Phrommathep Rd."
+  "address_conflict": "Wongnai gives 185 Phrommathep, Overture 156 Phrommathep (same road); pin 19 m from Phrommathep Rd.",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (8 m from pin)."
  },
  {
   "name": "REDCOFFEE",
@@ -1647,7 +1681,8 @@
   "notes": "",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Overture f9b1386c same name/address, Instagram redcoffee.ubon. Newest dated evidence 2024-11.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (3 m from pin)."
  },
  {
   "name": "Heart Meltcha",
@@ -1699,7 +1734,8 @@
   "notes": "Matcha-focused.",
   "recheck": "PASS",
   "recheck_notes": "Overture fa55a3f9 same name/address. Serves coffee, meals and bakery as well as matcha, so counted as a café.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "POKA POKA COFFEE",
@@ -1746,7 +1782,8 @@
   "notes": "",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Overture 14768c04 same name, 27 Phalorangrit. Lemon8 'Poka Poka Coffee&Drink' hit is in Pathum Thani, unrelated. No 2025-26 evidence.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "Bruwkaffee (316Slowbrew)",
@@ -1812,7 +1849,8 @@
   "notes": "No Overture or OSM point found for 316 Slowbrew/Bruwkaffee; old Google pin dropped. | restored 2026-12-18 at the maintainer's request",
   "category": "cafe",
   "category_label": "Specialty coffee / slow bar",
-  "address_conflict": "House number 16: both Overture records (meta) and the reported official profile say 16. The Overture text names the road \"พโลชัย\" but the kept pin (edb1a7cd) is 9 m from Phalo Rangrit Rd and 215 m from Wat Burapha, matching Lemon8 \"ก่อนถึงวัดบูรพา\" and the reported 16 Phalorangrit address. Official Instagram/Facebook could not be opened (robots block), so the profile itself is unverified. Rejected Overture record ff93d937 (Phalo Chai Rd, 2.1 km away)."
+  "address_conflict": "House number 16: both Overture records (meta) and the reported official profile say 16. The Overture text names the road \"พโลชัย\" but the kept pin (edb1a7cd) is 9 m from Phalo Rangrit Rd and 215 m from Wat Burapha, matching Lemon8 \"ก่อนถึงวัดบูรพา\" and the reported 16 Phalorangrit address. Official Instagram/Facebook could not be opened (robots block), so the profile itself is unverified. Rejected Overture record ff93d937 (Phalo Chai Rd, 2.1 km away).",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "So match",
@@ -1881,7 +1919,8 @@
   "recheck_notes": "WEAK. The Wongnai address (I Condo, west side of town) is several km from the pin on Phon Phaen Rd; the pin comes from the shop's Facebook address (Overture 2f2f44b1, conf 0.689, TikTok @somatch_matcha), which could mean it moved to Phon Phaen, but this is not confirmed. Wongnai flags a possible clo",
   "category": "cafe",
   "category_label": "Matcha & coffee café",
-  "address_conflict": "Current shop: 99/4 Phon Phaen Rd (Overture 2f2f44b1 address matches; pin 17 m from Phon Phaen Rd). Older listing at 75/68 (I Condo / Sukha Upatham area, Wongnai \"may have closed\") is kept as a separate old listing and does not mark this shop closed. The shopfront was previously used by Cha Tea (ชาทีอุบล), per the Google AI summary."
+  "address_conflict": "Current shop: 99/4 Phon Phaen Rd (Overture 2f2f44b1 address matches; pin 17 m from Phon Phaen Rd). Older listing at 75/68 (I Condo / Sukha Upatham area, Wongnai \"may have closed\") is kept as a separate old listing and does not mark this shop closed. The shopfront was previously used by Cha Tea (ชาทีอุบล), per the Google AI summary.",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (13 m from pin)."
  },
  {
   "name": "CHA&COFF",
@@ -1922,7 +1961,8 @@
   "notes": "Not found in Overture or OSM; not checked online. Old Google pin dropped. | restored 2026-12-18 at the maintainer's request",
   "category": "cafe",
   "category_label": "Coffee & matcha shop (provisional)",
-  "address_conflict": "Provisional: Overture confidence 0.45 is below our usual 0.5 guard, but the record's own address (82/3 ถนน ศรีณรงค์) matches and the pin is 14 m from Si Narong Rd."
+  "address_conflict": "Provisional: Overture confidence 0.45 is below our usual 0.5 guard, but the record's own address (82/3 ถนน ศรีณรงค์) matches and the pin is 14 m from Si Narong Rd.",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (43 m from pin)."
  },
  {
   "name": "Tafa Homemade Cakes & Coffee",
@@ -1978,7 +2018,8 @@
   "notes": "No Overture or OSM point; old Google pin dropped. | restored 2026-12-18 at the maintainer's request",
   "category": "bakery",
   "category_label": "Bakery & café",
-  "address_conflict": "Wongnai official listing gives 33/2 Chongkon Nithan Rd; a directory site (polomap, copies Google) gives 105 Luang Rd. Overture point is on Chongkon Nithan Rd (0 m), so it matches the Wongnai address. Overture confidence 0.48 (just under 0.5 guard), accepted because the address matches."
+  "address_conflict": "Wongnai official listing gives 33/2 Chongkon Nithan Rd; a directory site (polomap, copies Google) gives 105 Luang Rd. Overture point is on Chongkon Nithan Rd (0 m), so it matches the Wongnai address. Overture confidence 0.48 (just under 0.5 guard), accepted because the address matches.",
+  "directions_check": "Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (name search opened another place 1083 m away). MANUAL CHECK: only one source record (Overture, confidence 0.48); a name search for this café opens a place about 1.1 km away, so the pin may be wrong. Popup shows \"location still being verified\"."
  },
  {
   "name": "เจ้าคุณ กาแฟสด",
@@ -2014,7 +2055,8 @@
   "notes": "Overture conf 0.637 at 264 Phrommarat, 0 m from old pin. Chain-like local brand (also branches at Thung Si Mueang ef9251d3 and the provincial court).",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "WEAK. Overture meta record has low confidence (0.637), no website. A second record 'ร้านเจ้าคุณกาแฟสด สาขาทุ่งศรีเมือง' (ef9251d3, 139-1 Upparat Rd, conf 0.806) exists ~600 m away, so this brand has another branch. No web evidence found for the Phrommarat branch.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (2 m from pin)."
  },
  {
   "name": "Craft FeZzz Brew",
@@ -2061,7 +2103,8 @@
   "notes": "",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Overture ffdc0106 same name/address. Sells coffee (bael-fruit coffee photo). No firm 2025-26 dated evidence.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (0 m from pin)."
  },
  {
   "name": "Wrong Way Cafe",
@@ -2300,7 +2343,8 @@
   "notes": "Overture \"Punthai Coffee สาขาถนนสรรพสิทธิ์\" 239 Thepyothi Rd (conf 0.612), on Thep Yothi Rd 1 m; matches address.",
   "recheck": "PASS",
   "recheck_notes": "Overture meta record same name/address; pin at Thepyothi/Sappasit corner (1 m / 8 m).",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "Matt Cafe & Bar (แมทคาเฟ่แอนด์บาร์)",
@@ -2651,7 +2695,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture meta record with official website; pin on Phichit Rangsan Rd 8 m. Note: Godfather also has a Centara Ubon branch (not this pin).",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "LIFE Roaster",
@@ -2695,7 +2740,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Name/address match Overture meta; pin on Suriyat Rd 15 m.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (8 m from pin)."
  },
  {
   "name": "Luk6 Cafe ลักษณ์6 คาเฟ่อุบล & ร้านอาหารอุบล",
@@ -2740,7 +2786,8 @@
   "notes": "Matcha-focused café. | Same Luk6 Chayangkun 21 shop as ed1fd44a.",
   "recheck": "FAIL_LOCATION",
   "recheck_notes": "Pin (ed1fd44a) sits east of Chayangkun Rd by Soi 22/24, ~640 m from Soi 21/3 and on the wrong side of the road. Another Overture meta record 3f88a2d7 'ลักษณ์6 คาเฟ่อุบล' (2 Soi Chayang Kun 21, conf 0.947, shared_point false) is at 15.265837,104.840823; whereis: Soi Chayangkun 21/3 14 m, zone old. Sh",
-  "category": "restaurant"
+  "category": "restaurant",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (0 m from pin)."
  },
  {
   "name": "Saloon Coffee and Bar",
@@ -3340,7 +3387,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Pin inside the OSM 'Ubon Square' polygon (way 1563495866); matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "กาแฟคิดดี",
@@ -5337,7 +5385,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "The CUPS and Eatery",
@@ -12046,7 +12095,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Pin at Sappasit / Chonlaprathan-Tha Bo junction, 21 m from Sappasit Rd; matches 841 Sappasit. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (ถ.จงกลนิธารณ์ 95)",
@@ -12090,7 +12140,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Pin at corner of Chongkon Nithan (6 m) and Phalo Chai; matches 95 Chongkon Nithan. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (ต.ในเมือง 183,185)",
@@ -12134,7 +12185,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Address names no road; pin on Sappasit/Phon Phaen corner in Nai Mueang, consistent. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (ถ.บูรพาใน 345,347)",
@@ -12178,7 +12230,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "KaewProde Coffee",
@@ -12253,7 +12306,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (ถ.แจ้งสนิท 214)",
@@ -12297,7 +12351,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (ถ.สุขาอุปถัมภ์ 111)",
@@ -12341,7 +12396,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (Airport)",
@@ -12385,7 +12441,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Pin inside the OSM airport terminal building (way 424778196); address is the airport (297). Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (Sunee Tower)",
@@ -12429,7 +12486,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Pin inside the OSM Sunee Grand Hotel polygon (way 1391556356) = Sunee Tower, 512/8 Chayangkun. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (ถ.ธรรมวิถี 54/3)",
@@ -12473,7 +12531,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (ถ.ชยางกูร 67/1)",
@@ -12517,7 +12576,8 @@
   "notes": "Chain branch listed in the current official store locator (via AllThePlaces).",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (ถ.อุบล-ตระการ 127/1)",
@@ -12553,7 +12613,8 @@
   "notes": "Overture meta f2a4a3e4 is 10 m from the OSM pin (same branch). No branch-level dated evidence found.",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "OSM pin 10 m from meta record with same address and cafe-amazon.com website (conf 0.996). Not in the AllThePlaces official list; nearest AllThePlaces Amazon is 67/1 Soi Chayangkun 42, 483 m south (b52d062d), a different branch. No dated evidence.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "Pin = OpenStreetMap node/679787562 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch). LOW: address names Ubon–Trakan Rd but OSM has no road with that name near the pin (nearest: outer ring road 107 m); OSM pin is 10 m from an Overture record with the same address."
  },
  {
   "name": "อินทนิล (ปั๊มบางจากห้วยคุ้ม) · Inthanin Coffee (Bangchak Huai Khum)",
@@ -12590,7 +12651,8 @@
   "notes": "Overture d6dc0081 (Foursquare, 22 m) and d323ceb4 (meta, 96 m) are the same branch.",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "OSM node is 'อินทนิลดีเยี่ยมบางจาก', 22 m from Foursquare 'Inthanin Coffee' (updated 2026-04) and 110 m from meta 'Intanin ปั๊มบางจากห้วยคุ้ม' (d323ceb4, conf 0.84, 19 m from Chayangkun Rd). Pin is within tolerance; d323ceb4 would sit closer to the road if you want to move it (passes shared_point fa",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/12011969859 record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "Spider coff",
@@ -12714,7 +12776,8 @@
   "notes": "Old-town record, outside zone 2.",
   "recheck": "PASS",
   "recheck_notes": "OSM node 'Balcony Kiss' amenity=cafe; Overture meta record 1708ee53 'BalconyKiss Coffee' (141 Phichitrangsan) lies 7 m away, confirming. Pin 13 m from Phichit Rangsan Rd.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/12336533601 record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (4 m from pin)."
  },
  {
   "name": "Take A Break เซ็นทรัลพลาซา อุบลราชธานี · Take A Break (Central Plaza Ubon)",
@@ -13051,7 +13114,8 @@
   ],
   "prev_list": "mapped",
   "notes": "Same as mapped DB record index 39 \"สตาร์บัคส์ · Starbucks (Central Plaza)\" (OSM node/3488626311). DB index 153 is also a duplicate of it. | Kept OSM pin. | Same branch as db:39.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/3488626311 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "Ricco Caf",
@@ -13659,7 +13723,8 @@
   "notes": "Roastery near the bus terminal / Soi Mae Chi; Overture point on Sin Udom Rd 5 m, next to Mae Chi Rd.",
   "recheck": "PASS",
   "recheck_notes": "Pin on Sin Udom Rd 5 m, Soi Mae Chi 99 m; matches.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (7 m from pin)."
  },
  {
   "name": "42 Cafe",
@@ -15256,7 +15321,8 @@
   "notes": "AllThePlaces store-locator record (124 ม.11 Kham Yai); AllThePlaces = scraped from official locator, so the branch is listed by PTT OR.",
   "recheck": "PASS",
   "recheck_notes": "Address 124 ม.11 Kham Yai names no road; pin in Kham Yai area (chayangkun zone), 171 m from Sin Udom Rd. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch). LOW: rural pin more than 150 m from a named OSM road; sources agree."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (ม.10 ต.แจระแม 191)",
@@ -15300,7 +15366,8 @@
   "notes": "AllThePlaces store-locator record (191 ม.10 Chaeramae).",
   "recheck": "PASS",
   "recheck_notes": "Pin at Dong U Phueng roundabout area off Chaeng Sanit; consistent with ม.10 Chaeramae. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "เมด้าคอฟฟี่",
@@ -17083,7 +17150,8 @@
   ],
   "prev_list": "mapped",
   "notes": "Kept existing OSM pin; ATP point 4747c4e5 is 65 m away with same branch. Meta point e4058a08 has the same address 282/1 ม.16 but sits 631 m away, so it is treated as the same branch and its pin is not used.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13446865609 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน ปตท.ชนะชัยไร่น้อย (ลานดูบัว) · Café Amazon PTT Chanachai Rai Noi",
@@ -17128,7 +17196,8 @@
   ],
   "prev_list": "mapped",
   "notes": "Kept existing OSM pin; ATP point 0a8f393f is 95 m away, same 389 ม.14 address.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13447021074 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (703 ม.3 Rai Noi)",
@@ -17172,7 +17241,8 @@
   "notes": "Address has no street; pin is 129 m from Soi Khun Ot / outer ring road link. No contradiction found.",
   "recheck": "PASS",
   "recheck_notes": "Village address ม.3 Rai Noi; pin in Rai Noi outskirts near Khun Od ring road lane; consistent. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (Somdet Rd, Pathum)",
@@ -17216,7 +17286,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (Kut Lat, outer ring road)",
@@ -17260,7 +17331,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Pin on Outer Ring Road east of airport; consistent with ม.9 Kut Lat. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน สาขาสาริน 10 · Café Amazon Sarin 10",
@@ -17305,7 +17377,8 @@
   "notes": "Meta d8e8c672 'สาขา สาริน10' has the same address but confidence 0.27 and a pin 1 km away: not used.",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน สาขา The Village บ้านตำแย · Café Amazon The Village Ban Tamyae",
@@ -17350,7 +17423,8 @@
   "notes": "Address has no street (village/estate area near Supalai Bella). Meta a79342a3 (same 480 ม.1 address, 'The Village บ้านตำแย') has confidence 0.29 and a pin 6 km north: not used.",
   "recheck": "PASS",
   "recheck_notes": "Pin among Ban Tamyae estates (Supalai Bella 66 m); consistent with 480 ม.1 Rai Noi / The Village. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน แคนคำ · Café Amazon CanCome (Ban Khaen Kham)",
@@ -17427,7 +17501,8 @@
   "notes": "",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Identity OK (Overture meta 809d6466, same address, conf 0.936). Pin 126 m from Ubon-Trakan Rd beside the existing PTT Café Amazon pin (11 m), consistent with 'behind PTT Rai Noi'; Ban Thung Sawang village node ~0.5 km. The earlier Facebook post (Jul 2026) could not be checked; my searches found no o",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (0 m from pin)."
  },
  {
   "name": "Hoogah Cafe' สาขาลานดูบัว (Hoogah Academy) · Hoogah Cafe' (Lan Du Bua)",
@@ -17466,7 +17541,8 @@
   "notes": "Small local chain (also branch at 50th Anniversary hospital).",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Identity OK (Overture meta c1abc46a, conf 0.919). Same Lan Du Bua building as Kojiten; pin OK. The earlier Facebook evidence (Nov 2026) could not be checked and searches found nothing dated. Low-confidence duplicate 45ca620e (conf 0.381) elsewhere - ignore.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (16 m from pin)."
  },
  {
   "name": "Thyme Cafe'",
@@ -17547,7 +17623,8 @@
   "notes": "Another branch is on Suriyat Rd (old town, not in this pack).",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Identity OK (Overture meta f42fed85 '146', conf 0.959). Pin 46 m from Soi Chayangkun 42, matches. Earlier Facebook/Lemon8 evidence was given without a checkable URL; my searches found nothing dated.",
-  "category": "bakery"
+  "category": "bakery",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (2 m from pin)."
  },
  {
   "name": "เฮือนพะยอม คาเฟ่ · Huean Phayom Cafe",
@@ -17591,7 +17668,8 @@
   "notes": "Evidence is thin (a review ~1 year old).",
   "recheck": "PASS",
   "recheck_notes": "Pin 45 m from Soi Chayangkun 42; matches. Evidence is a round-up listing, not a review.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (5 m from pin)."
  },
  {
   "name": "115 Bakehouse x Coffee Bar (Rai Noi)",
@@ -17640,7 +17718,8 @@
   "notes": "Same brand has a second shop in the old town (fire-station area), not this pin.",
   "recheck": "PASS",
   "recheck_notes": "Village-road address (Ariya 5 estate not named in OSM); pin in Rai Noi estates 145 m from Ing Fah lanes, 294 m from Ubon-Trakan. Accepted under the unnamed-lane rule.",
-  "category": "bakery"
+  "category": "bakery",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (3 m from pin)."
  },
  {
   "name": "บ้านหัวคำ คาเฟ่ · BaanHuakham Cafe' & Farmstay",
@@ -17685,7 +17764,8 @@
   "notes": "Foursquare 06776786 is the same place.",
   "recheck": "PASS",
   "recheck_notes": "Identity OK (Overture meta 192fa8c2, same address). OSM road data gap (no named road within 900 m), pin in Kham Yai outskirts; cannot check closer.",
-  "category": "restaurant"
+  "category": "restaurant",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (28 m from pin)."
  },
  {
   "name": "บ้านไร่รัตนคาเฟ่ · Ban Rai Rattana Cafe",
@@ -17724,7 +17804,8 @@
   "notes": "",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Identity OK (Overture meta 97abb491, conf 0.944). Pin 19 m from Hwy 2050 (OSM 'Ubon-Trakan Road'). The earlier evidence was a Google review I can't check; searches found nothing dated.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (0 m from pin)."
  },
  {
   "name": "อินทนิล · Inthanin",
@@ -17765,7 +17846,8 @@
   "notes": "Kept existing OSM pin (Ubon-Trakan Road 60 m). Google Maps shows a live listing 'Inthanin Coffee - บ้านนาเมือง' (ม.2 274) at this spot with hours, but I found no dated 2025-26 post/review and the Inthanin store locator page did not load branch data.",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "OSM node only ('Inthanin', amenity=cafe); no Overture record of any source within 1.5 km, so identity rests on OSM alone. No dated evidence found. The first agent's Google Maps note was not usable as evidence.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13411237162 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "อิงใจ Bakehouse & Fine Coffee · Ingjai Bakehouse & Fine Coffee",
@@ -17809,7 +17891,8 @@
   "notes": "Evidence thin (review about 1 year old).",
   "recheck": "PASS",
   "recheck_notes": "Identity OK (Overture meta 68e59543; category casual_eatery but name/listing = bakehouse & coffee). Village address with no named street; pin ~1.2 km from Ban Pla Duk village node, within village lands; accepted.",
-  "category": "bakery"
+  "category": "bakery",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "บุญมีคาเฟ่ · Boonmee Cafe Second Hand Shop & Milk Bar",
@@ -18789,7 +18872,8 @@
   "notes": "Hours 08:00-19:00 daily per Wanderlog.",
   "recheck": "PASS",
   "recheck_notes": "Overture meta 75e70bb2 matches name/address; pin on Chaeng Sanit Rd 17 m.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (9 m from pin)."
  },
  {
   "name": "บ้านริมมูล คาเฟ่ แอนด์ รีสอร์ท · Baanrimmoon Café & Resort",
@@ -18841,7 +18925,8 @@
   "notes": "db 163 'Khafe Rim Mun (Hat Khu Duea)' is the generic name of this place (same 'Unnamed Rd, Hat Khu Duea' address and same coffee hours 09:00-17:00 per Lemon8); renamed to Baanrimmoon. Medium-high confidence they are the same.",
   "recheck": "PASS",
   "recheck_notes": "Riverside lanes unnamed in OSM; pin at Hat Khu Duea riverside next to Homebar, consistent.",
-  "category": "restaurant"
+  "category": "restaurant",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (7 m from pin)."
  },
  {
   "name": "มองมูล คาเฟ่ · Mongmoon Cafe & Restaurant",
@@ -18898,7 +18983,8 @@
   "notes": "Overture 'MongMoon -มองมูล' (meta) address 251 ม.6 ต.แจระแม.",
   "recheck": "FAIL_NOT_CAFE",
   "recheck_notes": "Borderline. Identity, location and open status OK, but it is mainly a riverside Thai restaurant (cafe by day). Keep only if mixed cafe-restaurants are wanted.",
-  "category": "restaurant"
+  "category": "restaurant",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (12 m from pin)."
  },
  {
   "name": "โฮมบาร์ · Homebar",
@@ -18945,7 +19031,8 @@
   "notes": "Overture 'HOME BAR (you feel life home)' address 182.",
   "recheck": "PASS",
   "recheck_notes": "Daytime coffee bar, evening bar: borderline but listed as a cafe; kept as PASS. Pin at Khu Duea riverside (unnamed lanes).",
-  "category": "nightlife"
+  "category": "nightlife",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "Caffè di Firenze",
@@ -19141,7 +19228,8 @@
   "notes": "Kept OSM pin. No 2025-2026 dated evidence found (Facebook not fetchable from here; web search found no dated reviews). db:151 (DD1773, 181 เลี่ยงเมือง) may be this same station branch but not proven. | 'ป่าอเมซอน บ้านทัพไท' = Café Amazon at PTT Thap Thai (same spot as db:43).",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "OSM pin 4 m from meta 'Café Amazon' (b6dcc1ed, conf 0.834); other shops at the same PTT ('Switch On Black Cocoa PTT ทัพไท', 'ป่าอเมซอน บ้านทัพไท') within 22 m. Not in AllThePlaces official list (nearest 2.5 km). No dated evidence.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13326015557 record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (Chaeng Sanit Rd, 343 ม.3)",
@@ -19181,7 +19269,8 @@
   ],
   "prev_list": "mapped",
   "notes": "Kept OSM pin. Active status rests on presence in the brand store locator via AllThePlaces (scraped 2 Dec 2026).",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/7810851043 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน เซ็นทรัล อุบลราชธานี ชั้น 2 · Café Amazon SC3349 Central Ubon 2F",
@@ -20346,7 +20435,8 @@
   "notes": "Overture Foursquare record (updated Apr 2026, phone 083-798-9897). Lemon8 Chaeramae 2025 post lists it twice (In The Garden / คาเฟ่ใกล้บ้าน, same address). A Lemon8 post puts it off Chaeng Sanit Rd, not far from the new provincial hall, which fits the point.",
   "recheck": "PASS",
   "recheck_notes": "Caution: the pin comes only from a Foursquare record (c135146f, conf 0.77, 2026-04). Pin is in Chaeramae (zone chaeng) 1.6 km off Chaeng Sanit Rd; Ban Thung Khun Noi village is not in OSM, so the exact spot can't be checked. No meta record found in the packs.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (0 m from pin)."
  },
  {
   "name": "อินทนิล เซ็นทรัลอุบล · Inthanin Coffee Central Ubon",
@@ -22150,7 +22240,8 @@
   ],
   "prev_list": "mapped",
   "notes": "",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/12300888005 record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (17 m from pin)."
  },
  {
   "name": "แสนสุขโฮมคาเฟ่ · Sansook Home Cafe",
@@ -22195,7 +22286,8 @@
   ],
   "prev_list": "mapped",
   "notes": "No 2025-26 evidence found (FB blocked). Overture b39d1733 'แสนสุขโฮมคาเฟ่' (separate FB page + IG, 2.4 km south on Sathonlamak) may be a newer/second location; not merged, left unexamined beyond this. Lemon8 post Jan 2026 does not say which location; OSM pin kept at the Wongnai address (215 Moo 15 Sathonlamak).",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/4322586827 record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (2 m from pin)."
  },
  {
   "name": "คำปุน มิวเซียม คาเฟ่ · Khampun Museum Cafe",
@@ -22247,7 +22339,8 @@
   "notes": "No dated 2025-26 evidence found in searches (FB not fetchable).",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "OSM pin 28 m from meta 'khampun museum cafe' (c05a7f97, same address). No 2025-26 evidence.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = OpenStreetMap node/5537752261 record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (24 m from pin)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (Kantharalak Rd, Saen Suk)",
@@ -22287,7 +22380,8 @@
   ],
   "prev_list": "mapped",
   "notes": "",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/5371740248 record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (PTT Ban Ko)",
@@ -22335,7 +22429,8 @@
   "notes": "Not present in the AllThePlaces store-locator scrape at this spot; no dated branch evidence found.",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Three meta records agree within 47 m (bfaa52e2 'Cafe Amazon, Kantharalak Rd'; 230adf52 'อเมซอน ปตท. บ้านก่อ'; 3f22d464). whereis could not check the road because the OSM road extract stops ~1.5 km north. Not in AllThePlaces list (nearest 1.7 km).",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/5371740252 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (Kaew Sena Rd)",
@@ -22375,7 +22470,8 @@
   ],
   "prev_list": "mapped",
   "notes": "",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "Pin = OpenStreetMap node/7792420509 record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch). LOW: address names Kaew Sena Rd, which is not named in OSM here; AllThePlaces store-locator record is 45 m from the pin."
  },
  {
   "name": "อินทนิล · Inthanin Coffee (Warin)",
@@ -22410,7 +22506,8 @@
   "notes": "OSM node id 13148777333 suggests it was mapped recently (2025-26) but no dated branch page found.",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "OSM node 'Inthanin' (oddly tagged cuisine=bubble_tea, hours 07-19). No Overture record of the brand within 1.5 km, so identity rests on OSM alone. No dated evidence.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = OpenStreetMap node/13148777333 record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "พันธุ์ไทย · Punthai Coffee (Warin)",
@@ -22445,7 +22542,8 @@
   "notes": "OSM node id 13132880882 suggests recent mapping; no branch page found.",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "OSM node 'Punthai Coffee' is 21 m from an OSM 'Max Mart' building, which fits a PT-station Punthai. No Overture record within 1.5 km. Wongnai chain page shows no Ubon branches (partial list). No dated evidence.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "Pin = OpenStreetMap node/13132880882 record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch). LOW: rural pin more than 150 m from a named OSM road; sources agree."
  },
  {
   "name": "ฮิปปี้โรสเธอร์ · Hippie Roaster",
@@ -22501,7 +22599,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Pin on Thetsaban 8 Rd 7 m; matches.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (0 m from pin)."
  },
  {
   "name": "มิกซ์คอฟ · MixKoff",
@@ -22826,7 +22925,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Café in a small hotel, no alcohol mentioned despite 'Bar' in name. Pin Thahan Rd 6 m / Sathani Rd 9 m.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (4 m from pin)."
  },
  {
   "name": "ปาปิลิโอ · All New Papilio (Papilio House)",
@@ -22883,7 +22983,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "OSM's Niwat Withi segment ends in Warin centre, but the pin is 146 m south of the 100-Pi bridge, matching Wongnai's directions. Wongnai lists it as a cafe with meals.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (name search opened another place 2917 m away)."
  },
  {
   "name": "เสกสรร คาเฟ่ · seksan. CAFE'",
@@ -23625,7 +23726,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Identity OK (Overture meta 744e15d8 'Blue Cabin Coffee', 295 Ban Maet, IG bluecabin.ubon). Pin in UBU zone 405 m from Nam Mun 5 Rd, consistent with 'past Gate 3'. Wongnai lists it as a cafe. Evidence weak (owner listing/photo date only).",
-  "category": "restaurant"
+  "category": "restaurant",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "Owl Coffee",
@@ -23813,7 +23915,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Pin on Si Sa Ket Rd west Warin; consistent with ม.6 Kham Nam Saep. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (260/1 ถ.ศรีสะเกษ 1 ต.วารินชำราบ)",
@@ -23857,7 +23960,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (111 ม.4 ต.คำน้ำแซบ)",
@@ -23901,7 +24005,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Pin on Outer Ring Road, Kham Nam Saep side west of Warin; address names no road. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (55-57-59 ถ.สกลมาร์ถ ต.วารินชำราบ)",
@@ -23945,7 +24050,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (357 ม.11 ต.แสนสุข)",
@@ -23989,7 +24095,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Pin on Sathonlamak Rd south of Warin; consistent with ม.11 Saen Suk. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon (41 ถนน กันทรลักษ์ ตำบล วารินชำราบ)",
@@ -24033,7 +24140,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture ATP record name/address match this branch; whereis road matches address. Chain branch: ATP store-locator listing counts as current per brief.",
-  "category": "chain"
+  "category": "chain",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: exact-coordinate link (chain branch)."
  },
  {
   "name": "คาเฟ่ อเมซอน · Café Amazon",
@@ -24124,7 +24232,8 @@
   "notes": "Weak-ish: owner uploads on Wongnai, no reviews.",
   "recheck": "PASS",
   "recheck_notes": "Pin on Thetsaban 9 Rd 8 m; matches.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (5 m from pin)."
  },
  {
   "name": "ส่งสาร (วาริน) · Songsarn Warin (Railway Station Coffee & home roaster)",
@@ -24168,7 +24277,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Warin branch of SongSarn (the old-town branch is a separate Overture record 6a6a54b8 on Phrommathep Rd). Pin on Kasem Suk Rd 7 m; matches.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "Amber House Coffee and Food · Amber House",
@@ -24212,7 +24322,8 @@
   "notes": "",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Identity and pin OK (Sathitnimankan Rd 6 m). I could not confirm the earlier '2026/02/15 image' claim; no dated 2025-26 evidence found.",
-  "category": "restaurant"
+  "category": "restaurant",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (4 m from pin)."
  },
  {
   "name": "ทรี ซี เฮ้าส์ · Three C Haus",
@@ -24256,7 +24367,8 @@
   "notes": "",
   "recheck": "PASS_NO_RECENT",
   "recheck_notes": "Identity and pin OK (Thetsaban 6 Rd 9 m). Only a photo-path date; treated as no real recent evidence.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (2 m from pin)."
  },
  {
   "name": "จริงใจคาเฟ่ (บ่อตกปลานาคำ) · Jing jai cafe",
@@ -24300,7 +24412,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Cafe at a fishing-pond site; Wongnai lists it as cafe. Address names no road; pin in Saen Suk 274 m from Sinnuson road, plausible. Evidence weak (owner listing date).",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin). LOW: rural pin more than 150 m from a named OSM road; sources agree."
  },
  {
   "name": "STAT Coffee & Cafe",
@@ -24344,7 +24457,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture address is just the coordinates; Wongnai address matches pin on Outer Ring (bypass) Rd 12 m, near Saiklang Ban Kham Charoen Rd. Evidence weak (listing date).",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (16 m from pin)."
  },
  {
   "name": "ฮักวาริน คาเฟ่ · HUGWARIN",
@@ -24918,7 +25032,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Pin 34 m from Thetsaban 5 Rd; matches.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (23 m from pin)."
  },
  {
   "name": "Tuenjai.warin · Tuenjai Cafe (Tuenjai.warin)",
@@ -24972,7 +25087,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Pin Amphoe Rd 11 m; matches. Overture conf 0.677 but website/IG match.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (40 m from pin)."
  },
  {
   "name": "Forest Cafe",
@@ -25016,7 +25132,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Soi Pracha Sansuk 5 is not in OSM; pin 231 m from Soi Pracha Sansuk 1 in the same lane block off Sathonlamak; plausible. Evidence is early 2025 only.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (3 m from pin). LOW: rural pin more than 150 m from a named OSM road; sources agree."
  },
  {
   "name": "Caffee - Warin Chamrap · CAFFEE Warin",
@@ -25065,7 +25182,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Overture website caffeewarin.com; pin Sathonlamak Rd 30 m; matches.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (79 m from pin)."
  },
  {
   "name": "ซานหลิงอู่ 305 คาเฟ่ 三〇五 · Sanlingwu 305 Cafe",
@@ -25109,7 +25227,8 @@
   "notes": "",
   "recheck": "PASS",
   "recheck_notes": "Serves coffee and tea - counted as cafe. Pin Sathonlamak Rd 16 m; matches.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.1 m). Android: geo link OK. iPhone/computer: name link opens this café (44 m from pin)."
  },
  {
   "name": "Labsationary",
@@ -25197,7 +25316,8 @@
   "notes": "Board-game cafe near UBU.",
   "recheck": "PASS",
   "recheck_notes": "Board-game café still serving coffee. Pin in UBU zone, no named OSM road nearby; address lane not in OSM, accepted under campus/village rule.",
-  "category": "cafe"
+  "category": "cafe",
+  "directions_check": "PASS. Pin = Overture Maps Places record (0.0 m). Android: geo link OK. iPhone/computer: name link opens this café (1 m from pin)."
  },
  {
   "name": "Rogue Roasters",

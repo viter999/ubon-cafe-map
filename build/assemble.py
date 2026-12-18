@@ -97,7 +97,7 @@ rep("chipRow($('areaF'), AREAS_F.filter(([k]) => k==='all' || used.has(k)), () =
 { const b = document.createElement('button'); b.className = 'fc chain'; b.id = 'fChain'; b.setAttribute('aria-pressed','false'); b.textContent = 'ซ่อนร้านเชน · Hide chains';
   b.onclick = () => { hideChains = !hideChains; b.classList.toggle('on', hideChains); b.setAttribute('aria-pressed', hideChains); b.textContent = hideChains ? 'แสดงร้านเชน · Show chains' : 'ซ่อนร้านเชน · Hide chains'; renderList(); render(); }; $('areaF').after(b); }""")
 rep("#toast{", "#fChain{justify-self:start;align-self:flex-start;width:auto;margin:0 0 8px 16px;font-size:12px;padding:5px 12px}#fChain.on{background:var(--brown);color:#fff;border-color:var(--brown)} #toast{")
-rep("$('pnote').textContent = c.h ? 'เวลาเปิด · Hours: ' + c.h : '';", "$('pnote').textContent = (c.h ? 'เวลาเปิด · Hours: ' + c.h + ' · ' : '') + (c.ch ? 'ร้านเชน ข้อมูลจาก OpenStreetMap ยังไม่ได้ตรวจทีละสาขา · Chain branch from OpenStreetMap, not checked one by one' : '');")
+rep("$('pnote').textContent = c.h ? 'เวลาเปิด · Hours: ' + c.h : '';", "$('pnote').textContent = (c.h ? 'เวลาเปิด · Hours: ' + c.h + ' · ' : '') + (c.ch ? 'ร้านเชน ข้อมูลจาก OpenStreetMap ยังไม่ได้ตรวจทีละสาขา · Chain branch from OpenStreetMap, not checked one by one' : '') + (c.uv ? 'ตำแหน่งร้านยังรอยืนยัน อาจคลาดเคลื่อน · Location still being verified, may be off' : '');")
 # ---- city-wide first view: fit all cafés into the open part of the screen ----
 rep("const START = {pos:new THREE.Vector3(-470,640,820), target:new THREE.Vector3(-330,0,110)};",
 "const OLD = {pos:new THREE.Vector3(-470,640,820), target:new THREE.Vector3(-330,0,110)};\nconst START = {pos:OLD.pos.clone(), target:OLD.target.clone()};")
