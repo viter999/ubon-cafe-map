@@ -440,8 +440,9 @@ const pop = $('pop'), v3 = new THREE.Vector3();
 const showPop = c => {
   $('pname').textContent = c.n; $('parea').textContent = c.area;
   const dname = c.n.split(' · ')[0].trim();
-  $('pdir').target = mobile() ? '_self' : '_blank';
-  $('pdir').href = 'https://www.google.com/maps/dir/?api=1&destination=' + (c.ch ? c.ll[0] + ',' + c.ll[1] : encodeURIComponent(dname + ' อุบลราชธานี'));
+  // Android: http(s) Google Maps links bounce back on some phones; the geo: link opens the map app chooser reliably
+  if (/Android/i.test(navigator.userAgent)) { $('pdir').target = '_self'; $('pdir').href = `geo:${c.ll[0]},${c.ll[1]}?q=${c.ll[0]},${c.ll[1]}(${encodeURIComponent(dname.replace(/[()]/g, " ").replace(/\s+/g, " ").trim())})`; }
+  else { $('pdir').target = '_blank'; $('pdir').href = 'https://www.google.com/maps/dir/?api=1&destination=' + (c.ch ? c.ll[0] + ',' + c.ll[1] : encodeURIComponent(dname + ' อุบลราชธานี')); }
   $('parea').textContent = c.area;
   $('pfav').setAttribute('aria-pressed', favs.has(c.n));
   $('pphoto').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(c.n + ' Ubon Ratchathani');
